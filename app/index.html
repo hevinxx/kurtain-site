@@ -5,14 +5,16 @@
 <meta property="og:title" content="Kurtain">
 <meta property="og:description" content="Covers Instagram Reels and the Explore feed. Search keeps working.">
 <meta property="og:image" content="https://hevinxx.github.io/kurtain-site/app/icon.png">
+<link rel="canonical" href="https://kijige-studio.github.io/kurtain/app/">
 <link rel="icon" href="icon.png">
 <script>
-  // Android에서는 페이지를 보여 주지 않고 Play로 바로 보낸다. 미리보기: ?stay
+  // Android에서는 페이지를 보여 주지 않고 Play로 바로 보낸다. 그 밖의 환경과 ?stay는 새 주소로 보낸다.
   // 인스타그램 인앱 브라우저는 https Play 링크를 웹 페이지로 열기 때문에 market://로 Play 스토어 앱을 띄운다.
   // 그 밖의 브라우저(Chrome 등)는 https Play 링크를 Play 스토어 앱으로 넘긴다.
   (function () {
     var ua = navigator.userAgent || "";
-    if (location.search.indexOf("stay") !== -1 || !/Android/.test(ua)) return;
+    var moved = "https://kijige-studio.github.io/kurtain/app/" + location.search + location.hash; // 새 주소(기지개스튜디오)
+    if (location.search.indexOf("stay") !== -1 || !/Android/.test(ua)) return location.replace(moved);
     var web = "https://play.google.com/store/apps/details?id=io.hevinxx.kurtain";
     if (/Instagram/.test(ua)) {
       location.href = "market://details?id=io.hevinxx.kurtain";
