@@ -1,5 +1,7 @@
 # kurtain-site
 
+> **이전 안내:** 공개 페이지는 https://kijige-studio.github.io/kurtain/ 로 옮겼다. 이 저장소의 주소는 기존 링크를 위해 영구 유지하며, 각 페이지는 새 주소로 이동한다(`app/`은 Android에서 Play로 바로 이동).
+
 Kurtain의 공개 페이지(개인정보 처리방침). GitHub Pages로 게시한다.
 원문은 비공개 저장소 kurtain의 docs/play-submission.md §2.
 
